@@ -6,6 +6,6 @@ Playground Series - Credit Card Fraud Prediction/preds/
 Playground Series - Credit Card Fraud Prediction/public_preds/
 Playground Series - Credit Card Fraud Prediction/submissions/
 
-# Until the competition ends (~2026-12-01): keep the whole folder private.
-# After the deadline, delete the next line and commit the notebooks + MODELING_SUMMARY.md.
-Playground Series - Credit Card Fraud Prediction/
+# Employee Attrition (started 2026-12-01): until the competition ends, keep the whole folder private.
+# After the deadline, delete the next line and commit only the notebooks + MODELING_SUMMARY.md (never data/, preds/, submissions/).
+Playground Series - Predicting Employee Attrition/
